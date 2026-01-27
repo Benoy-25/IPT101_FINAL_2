@@ -1,0 +1,10 @@
+C:\Users\Administrator\Desktop\IPT102Benoy\IPT102BenoySolution\IPT102BenoyData\bin\Debug\IPT102BenoyData.dacpac
+C:\Users\Administrator\Desktop\IPT102Benoy\IPT102BenoySolution\IPT102BenoyData\bin\Debug\IPT102BenoyData.dll
+C:\Users\Administrator\Desktop\IPT102Benoy\IPT102BenoySolution\IPT102BenoyData\bin\Debug\IPT102BenoyData.pdb
+C:\Users\Administrator\Desktop\IPT102Benoy\IPT102BenoySolution\IPT102BenoyData\obj\Debug\IPT102BenoyData.sqlproj.AssemblyReference.cache
+C:\Users\Administrator\Desktop\IPT102Benoy\IPT102BenoySolution\IPT102BenoyData\obj\Debug\Model.xml
+C:\Users\Administrator\Desktop\IPT102Benoy\IPT102BenoySolution\IPT102BenoyData\obj\Debug\refactor.xml
+C:\Users\Administrator\Desktop\IPT102Benoy\IPT102BenoySolution\IPT102BenoyData\obj\Debug\postdeploy.sql
+C:\Users\Administrator\Desktop\IPT102Benoy\IPT102BenoySolution\IPT102BenoyData\obj\Debug\predeploy.sql
+C:\Users\Administrator\Desktop\IPT102Benoy\IPT102BenoySolution\IPT102BenoyData\obj\Debug\IPT102BenoyData.dll
+C:\Users\Administrator\Desktop\IPT102Benoy\IPT102BenoySolution\IPT102BenoyData\obj\Debug\IPT102BenoyData.pdb

@@ -1,0 +1,8 @@
+﻿CREATE TABLE [dbo].[Vehicle]
+(
+	VehicleId INT IDENTITY(1,1) PRIMARY KEY,
+	 PlateNumber NVARCHAR(50) NOT NULL UNIQUE,
+	 Model NVARCHAR(50) NULL,
+	 Color NVARCHAR(50) NULL,
+	 VehicleType NVARCHAR(50) NULL
+)
