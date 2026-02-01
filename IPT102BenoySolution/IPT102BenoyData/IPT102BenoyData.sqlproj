@@ -64,6 +64,7 @@
     <Build Include="Stored Procedures\CreateVehicle.sql" />
     <Build Include="Stored Procedures\DeleteVehicle.sql" />
     <Build Include="Stored Procedures\UpdateVehicle.sql" />
+    <Build Include="Stored Procedures\GetVehicleById.sql" />
   </ItemGroup>
   <ItemGroup>
     <None Include="IPT102BenoyData.publish.xml" />

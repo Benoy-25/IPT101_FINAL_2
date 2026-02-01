@@ -1512,11 +1512,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Administrator\\Desktop\\IPT102Benoy\\IPT102BenoySolution\\IPT102BenoyRepository\\IPT102BenoyRepository.csproj",
+      "projectUniqueName": "D:\\Repository\\final\\IPT102Benoy\\IPT102BenoySolution\\IPT102BenoyRepository\\IPT102BenoyRepository.csproj",
       "projectName": "IPT102BenoyRepository",
-      "projectPath": "C:\\Users\\Administrator\\Desktop\\IPT102Benoy\\IPT102BenoySolution\\IPT102BenoyRepository\\IPT102BenoyRepository.csproj",
+      "projectPath": "D:\\Repository\\final\\IPT102Benoy\\IPT102BenoySolution\\IPT102BenoyRepository\\IPT102BenoyRepository.csproj",
       "packagesPath": "C:\\Users\\Administrator\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Administrator\\Desktop\\IPT102Benoy\\IPT102BenoySolution\\IPT102BenoyRepository\\obj\\",
+      "outputPath": "D:\\Repository\\final\\IPT102Benoy\\IPT102BenoySolution\\IPT102BenoyRepository\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

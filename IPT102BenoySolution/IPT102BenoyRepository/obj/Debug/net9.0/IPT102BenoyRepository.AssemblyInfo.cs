@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("IPT102BenoyRepository")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fe32ffaded81cc3a9ad8caf1a95a9fa067c0e3bc")]
 [assembly: System.Reflection.AssemblyProductAttribute("IPT102BenoyRepository")]
 [assembly: System.Reflection.AssemblyTitleAttribute("IPT102BenoyRepository")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

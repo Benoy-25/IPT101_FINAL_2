@@ -1,12 +1,37 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\IPT102Benoy\\IPT102BenoySolution\\",
-  "Documents": [],
+  "WorkspaceRootPath": "D:\\Repository\\final\\IPT102Benoy\\IPT102BenoySolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C4E7153-8977-4D31-A782-BAE7D8310E9F}|IPT102BenoyRepository\\IPT102BenoyRepository.csproj|d:\\repository\\final\\ipt102benoy\\ipt102benoysolution\\ipt102benoyrepository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C4E7153-8977-4D31-A782-BAE7D8310E9F}|IPT102BenoyRepository\\IPT102BenoyRepository.csproj|solutionrelative:ipt102benoyrepository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\Repository\\final\\IPT102Benoy\\IPT102BenoySolution\\IPT102BenoyRepository\\Repository.cs",
+              "RelativeDocumentMoniker": "IPT102BenoyRepository\\Repository.cs",
+              "ToolTip": "D:\\Repository\\final\\IPT102Benoy\\IPT102BenoySolution\\IPT102BenoyRepository\\Repository.cs",
+              "RelativeToolTip": "IPT102BenoyRepository\\Repository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T03:18:56.246Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
