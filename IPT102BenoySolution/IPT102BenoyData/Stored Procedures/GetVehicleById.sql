@@ -1,15 +1,8 @@
-﻿CREATE PROCEDURE [dbo].[GetVehicleById]
-	@VehicleID NVARCHAR(10) = NULL,
-	@SubjectName VARCHAR(50) = NULL,
-	@Units INT = NULL,
-	@SubjectCode NVARCHAR(50) = NULL
+CREATE PROCEDURE [dbo].[GetVehicleById]
+    @VehicleID INT
 AS
-	BEGIN
-	UPDATE [dbo].[Subjects]
-	SET 
-		[SubjectName] = @SubjectName,
-		[Units] = @Units,
-		[SubjectCode] = @SubjectCode
-	WHERE 
-		[SubjectID] = @SubjectID
-	END
+BEGIN
+    SELECT VehicleId, PlateNumber, Model, Color, VehicleType
+    FROM [dbo].[Vehicle]
+    WHERE VehicleId = @VehicleID
+END
